@@ -1,139 +1,302 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Zetrahedron — Podcast with Samarth</title>
-  <link rel="stylesheet" href="style.css"/>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/png" href="logo.png"/>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zetrahedron | Unscripted interviews from Panchkula</title>
+    <meta name="description" content="Zetrahedron is an unscripted interview show from Panchkula, hosted by Samarth Makol. Be a guest, sponsor an episode, or watch the conversations.">
+    <meta name="theme-color" content="#1531b4">
+
+    <!-- The preview people see when this link is shared on WhatsApp or LinkedIn -->
+    <meta property="og:title" content="Zetrahedron | Unscripted interviews from Panchkula">
+    <meta property="og:description" content="Zetrahedron is an unscripted interview show from Panchkula, hosted by Samarth Makol. Be a guest, sponsor an episode, or watch the conversations.">
+    <meta property="og:image" content="https://samarthmakol.github.io/zetrahedron-website/images/preview.jpg">
+    <meta property="og:url" content="https://samarthmakol.github.io/zetrahedron-website/">
+
+    <link rel="icon" href="images/logo.png">
+
+    <!-- Google Fonts: Anek, one font family for all five languages of the show -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600..800&amp;family=Anek+Gurmukhi:wght@600..800&amp;family=Anek+Latin:wdth,wght@75..125,400..800&amp;display=swap">
+
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="cursor" id="cursor"></div>
-  <div class="cursor-follower" id="cursorFollower"></div>
 
-  <nav class="navbar" id="navbar">
-    <a href="index.html" class="nav-logo">
-      <img src="logo.png" alt="Zetrahedron" class="nav-logo-img"/>
-    </a>
-    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
-      <span></span><span></span><span></span>
-    </button>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="index.html" class="nav-link active">Home</a></li>
-      <li><a href="about.html" class="nav-link">About</a></li>
-      <li><a href="episodes.html" class="nav-link">Episodes</a></li>
-      <li><a href="collaborate.html" class="nav-link">Collaborate</a></li>
-      <li><a href="contact.html" class="nav-link">Contact</a></li>
-    </ul>
-  </nav>
+    <a class="skip-link" href="#main">Skip to the content</a>
 
-  <section class="hero">
-    <div class="hero-bg">
-      <div class="star-field" id="starField"></div>
-      <div class="hero-glow"></div>
-      <div class="hero-grid"></div>
-    </div>
-    <div class="hero-content">
-      <div class="hero-tag reveal">🎙️ Now Streaming</div>
-      <h1 class="hero-title reveal">
-        <span class="title-line">WHERE BRILLIANT</span>
-        <span class="title-line accent-text">MINDS MEET</span>
-        <span class="title-line">THE MIC</span>
-      </h1>
-      <p class="hero-sub reveal">Real conversations. Raw ideas. Unfiltered perspectives.<br/>In Hindi, Punjabi, English &amp; more.</p>
-      <div class="hero-cta reveal">
-        <a href="episodes.html" class="btn-primary">Watch Episodes</a>
-        <a href="collaborate.html" class="btn-ghost">Collaborate With Us</a>
-      </div>
-      <div class="hero-quote reveal">
-        <em>"Beyond the Surface — Deep Conversations in Every Language"</em>
-      </div>
-    </div>
-    <div class="scroll-hint">
-      <div class="scroll-line"></div>
-      <span>Scroll</span>
-    </div>
-  </section>
+    <!-- ===== HEADER: the same on every page ===== -->
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <img src="images/logo.png" alt="" width="56" height="56">
+            Zetrahedron
+        </a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+        <nav id="menu" class="menu" aria-label="Main">
+            <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="episodes.html">Episodes</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <a class="button" href="contact.html?for=guest">Be a guest</a>
+        </nav>
+    </header>
 
-  <section class="stats-strip">
-    <div class="stat-item reveal"><span class="stat-num">Multi</span><span class="stat-label">Language Podcast</span></div>
-    <div class="stat-divider"></div>
-    <div class="stat-item reveal"><span class="stat-num">100%</span><span class="stat-label">Real Conversations</span></div>
-    <div class="stat-divider"></div>
-    <div class="stat-item reveal"><span class="stat-num">∞</span><span class="stat-label">Ideas Shared</span></div>
-    <div class="stat-divider"></div>
-    <div class="stat-item reveal"><span class="stat-num">Real</span><span class="stat-label">Impact. Always.</span></div>
-  </section>
+    <main id="main">
+        <!-- ===== HERO: what the show is, and who hosts it ===== -->
+        <section class="hero">
+            <h1>Tell your side of the story.</h1>
+            <img class="hero-photo" src="images/samarth-host.webp" alt="Samarth Makol smiling in the host&rsquo;s chair at the Zetrahedron studio" width="1500" height="1065" fetchpriority="high">
+            <div class="hero-text">
+                <p class="lead">Zetrahedron is an unscripted interview show. Join Samarth Makol for a conversation in Hindi, English or Punjabi, and now also in Spanish or Marathi. We publish the full interview on YouTube.</p>
+                <p class="actions">
+                    <a class="button" href="contact.html?for=guest">Be a guest</a>
+                    <a class="button button-line" href="services.html#sponsor">Sponsor an episode</a>
+                </p>
+            </div>
+        </section>
 
-  <section class="about-teaser">
-    <div class="about-teaser-img reveal">
-      <div class="img-frame">
-        <img src="host.jpg" alt="Samarth Makol" class="host-photo"/>
-        <div class="img-glow-ring"></div>
-      </div>
-    </div>
-    <div class="about-teaser-text reveal">
-      <p class="section-tag">The Host</p>
-      <h2 class="section-title">Samarth Makol</h2>
-      <p class="about-desc">At 19, Samarth Makol from Panchkula, Haryana built Zetrahedron with one mission — to sit across from the smartest people in every field and have conversations that actually matter. No scripts. No filters. Just raw truth. In whatever language connects best.</p>
-      <a href="about.html" class="btn-text">My Full Story →</a>
-    </div>
-  </section>
+        <!-- ===== ONE QUESTION, FIVE LANGUAGES: main.js types the question in the chosen language ===== -->
+        <section class="languages" aria-label="Choose your language">
+            <div class="wrap">
+                <p class="question" lang="en"><span class="hidden-text">What is your story?</span><span class="typed" aria-hidden="true">What is your story?</span></p>
+                <div class="language-buttons">
+                    <button type="button" lang="en" aria-pressed="true" data-language="English" data-question="What is your story?">English</button>
+                    <button type="button" lang="hi" aria-pressed="false" data-language="Hindi" data-question="आपकी कहानी क्या है?">हिन्दी</button>
+                    <button type="button" lang="pa" aria-pressed="false" data-language="Punjabi" data-question="ਤੁਹਾਡੀ ਕਹਾਣੀ ਕੀ ਹੈ?">ਪੰਜਾਬੀ</button>
+                    <button type="button" lang="es" aria-pressed="false" data-language="Spanish" data-question="¿Cuál es tu historia?">Español</button>
+                    <button type="button" lang="mr" aria-pressed="false" data-language="Marathi" data-question="तुमची कहाणी काय आहे?">मराठी</button>
+                </div>
+                <p class="language-news">Now also in Spanish and Marathi</p>
+                <a class="answer-link text-link" href="contact.html?for=guest&amp;language=English">Answer in English</a>
+            </div>
+        </section>
 
-  <section class="mid-quote">
-    <div class="mq-inner reveal">
-      <div class="mq-line"></div>
-      <blockquote class="mq-text">"Real Conversations. <span class="accent-text">Real People.</span> Real Impact."</blockquote>
-      <div class="mq-line"></div>
-    </div>
-  </section>
+        <!-- ===== THE GUESTS SO FAR ===== -->
+        <section class="section">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>Our guests so far</h2>
+                    <p>Ten guests have joined the show, including a former IAS officer, a corporate lawyer, founders, teachers and a dermatologist. Select a guest to watch the episode.</p>
+                </div>
+                <ul class="guest-wall">
+                    <li>
+                        <a href="episodes.html#ruchi-singla" data-episode="ruchi-singla">
+                            <span class="picture"><img src="images/ruchi-singla.webp" alt="Dr. Ruchi Singla speaking into the studio microphone" width="770" height="620" loading="lazy"><span class="play"></span></span>
+                            <b>Dr. Ruchi Singla</b>
+                            <span class="role">Research and startup incubation</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="episodes.html#vivek-atray" data-episode="vivek-atray">
+                            <span class="picture"><img src="images/vivek-atray.webp" alt="Vivek Atray speaking into the studio microphone" width="770" height="620" loading="lazy"><span class="play"></span></span>
+                            <b>Vivek Atray</b>
+                            <span class="role">Former IAS officer and TEDx speaker</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="episodes.html#arvind-chauhan-1" data-episode="arvind-chauhan-1">
+                            <span class="picture"><img src="images/arvind-chauhan-1.webp" alt="Arvind Chauhan speaking into the studio microphone" width="770" height="620" loading="lazy"><span class="play"></span></span>
+                            <b>Arvind Chauhan</b>
+                            <span class="role">Physics teacher, IIT Kanpur graduate</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="episodes.html#hitesh-gulati" data-episode="hitesh-gulati">
+                            <span class="picture"><img src="images/hitesh-gulati.webp" alt="Hitesh Gulati speaking into the studio microphone" width="770" height="620" loading="lazy"><span class="play"></span></span>
+                            <b>Hitesh Gulati</b>
+                            <span class="role">Founder, DiversityAce Business Consulting</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="episodes.html#rajan-gupta" data-episode="rajan-gupta">
+                            <span class="picture"><img src="images/rajan-gupta.webp" alt="Dr. Rajan Gupta speaking into the studio microphone" width="770" height="620" loading="lazy"><span class="play"></span></span>
+                            <b>Dr. Rajan Gupta</b>
+                            <span class="role">Dermatologist</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="episodes.html#ramandeep-saini" data-episode="ramandeep-saini">
+                            <span class="picture"><img src="images/ramandeep-saini.webp" alt="Dr. Ramandeep Saini speaking into the studio microphone" width="770" height="620" loading="lazy"><span class="play"></span></span>
+                            <b>Dr. Ramandeep Saini</b>
+                            <span class="role">Director Principal, CBSA Landran</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="episodes.html#deepali-gulati" data-episode="deepali-gulati">
+                            <span class="picture"><img src="images/deepali-gulati.webp" alt="Deepali Gulati speaking into the studio microphone" width="770" height="620" loading="lazy"><span class="play"></span></span>
+                            <b>Deepali Gulati</b>
+                            <span class="role">Co-founder, DiversityAce Business Consulting</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="episodes.html#advocate-ekant" data-episode="advocate-ekant">
+                            <span class="picture"><img src="images/advocate-ekant.webp" alt="Advocate Ekant speaking into the studio microphone" width="770" height="620" loading="lazy"><span class="play"></span></span>
+                            <b>Advocate Ekant</b>
+                            <span class="role">Corporate lawyer, Ekant Associates</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="episodes.html#ashok-kataria" data-episode="ashok-kataria">
+                            <span class="picture"><img src="images/ashok-kataria.webp" alt="Dr. Ashok Kataria speaking into the studio microphone" width="770" height="620" loading="lazy"><span class="play"></span></span>
+                            <b>Dr. Ashok Kataria</b>
+                            <span class="role">Chemistry teacher</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="episodes.html#harpreet-kaur" data-episode="harpreet-kaur">
+                            <span class="picture"><img src="images/harpreet-kaur.webp" alt="Harpreet Kaur speaking into the studio microphone" width="770" height="620" loading="lazy"><span class="play"></span></span>
+                            <b>Harpreet Kaur</b>
+                            <span class="role">Biology teacher</span>
+                        </a>
+                    </li>
+                    <li class="open-place">
+                        <div>
+                            <p class="big">Share your experience with our viewers.</p>
+                            <p>You do not need to be well known. What matters is knowledge that other people can use.</p>
+                        </div>
+                        <a class="button button-dark" href="contact.html?for=guest">Be a guest</a>
+                    </li>
+                </ul>
+            </div>
+        </section>
 
-  <section class="platforms">
-    <p class="section-tag reveal">Find Us On</p>
-    <h2 class="section-title reveal">Listen &amp; Watch Anywhere</h2>
-    <div class="platform-cards">
-      <a href="https://youtube.com/@zetrahedron?si=4b9z_PSMyEkA3kjL" target="_blank" class="platform-card reveal">
-        <div class="platform-icon yt">▶</div>
-        <span class="platform-name">YouTube</span>
-        <span class="platform-handle">@zetrahedron</span>
-      </a>
-      <a href="https://www.instagram.com/samarthmakol?igsh=MWEwZDZsNXZzcjQwcg==" target="_blank" class="platform-card reveal">
-        <div class="platform-icon ig">◈</div>
-        <span class="platform-name">Instagram</span>
-        <span class="platform-handle">@samarthmakol</span>
-      </a>
-    </div>
-  </section>
+        <!-- ===== THE TWO SERVICES: each bar is one episode, and gold marks the customer's part ===== -->
+        <section class="section section-mist">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>Two ways to work with us</h2>
+                </div>
+                <div class="two-ways">
+                    <article>
+                        <div class="episode-bar" aria-hidden="true">
+                            <span class="yours" style="--length: 100">The full episode is about your work</span>
+                        </div>
+                        <h3>Be a guest</h3>
+                        <ul class="ticks">
+                            <li>A full-length episode on YouTube</li>
+                            <li>Short clips for Instagram or YouTube</li>
+                            <li>Hindi, English or Punjabi, and now also Spanish or Marathi</li>
+                        </ul>
+                        <a class="button" href="services.html#guest">See what is included</a>
+                    </article>
+                    <article>
+                        <div class="episode-bar" aria-hidden="true">
+                            <span style="--length: 14"></span>
+                            <span class="yours" style="--length: 20">Mention</span>
+                            <span style="--length: 20"></span>
+                            <span class="yours" style="--length: 30">Your segment</span>
+                            <span style="--length: 16"></span>
+                        </div>
+                        <h3>Sponsor an episode</h3>
+                        <ul class="ticks">
+                            <li>A mention during the conversation</li>
+                            <li>A dedicated segment for your brand</li>
+                            <li>Shoutouts on YouTube and Instagram</li>
+                        </ul>
+                        <a class="button button-blue" href="services.html#sponsor">Plan a sponsorship</a>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-  <section class="collab-teaser">
-    <div class="collab-bg-text">COLLAB</div>
-    <div class="collab-content reveal">
-      <p class="section-tag">Work With Us</p>
-      <h2 class="section-title">Got Something Worth Talking About?</h2>
-      <p class="collab-desc">Whether you're a professional with a story to tell or a brand looking to reach a sharp, curious audience — Zetrahedron is your platform.</p>
-      <a href="collaborate.html" class="btn-primary">See Collaboration Options</a>
-    </div>
-  </section>
+        <!-- ===== THE HOST ===== -->
+        <div class="host-photo">
+            <img src="images/samarth-quote.webp" alt="Samarth Makol during an interview at the Zetrahedron studio" width="1800" height="1013" loading="lazy">
+            <div class="wrap">
+                <blockquote>
+                    <p>The best conversations happen when two people decide to be completely honest with each other.</p>
+                    <footer>Samarth Makol, founder and host</footer>
+                </blockquote>
+                <a class="text-link" href="about.html">Read more about the show</a>
+            </div>
+        </div>
 
-  <footer class="footer">
-    <img src="logo.png" alt="Zetrahedron" class="footer-logo-img"/>
-    <p class="footer-tagline">Beyond the Surface — Deep Conversations in Every Language</p>
-    <div class="footer-links">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="episodes.html">Episodes</a>
-      <a href="collaborate.html">Collaborate</a>
-      <a href="contact.html">Contact</a>
+        <!-- ===== REAL COMMENTS FROM YOUTUBE ===== -->
+        <section class="section">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>What viewers say</h2>
+                    <p>Comments from our YouTube channel.</p>
+                </div>
+                <ul class="comments">
+                    <li>
+                        <blockquote>A realistic picture of what it takes to build something meaningful.</blockquote>
+                        <a class="text-link" href="episodes.html#ruchi-singla" data-episode="ruchi-singla">On Dr. Ruchi Singla&rsquo;s episode</a>
+                    </li>
+                    <li>
+                        <blockquote>A much-needed conversation for our times!</blockquote>
+                        <a class="text-link" href="episodes.html#ramandeep-saini" data-episode="ramandeep-saini">On Dr. Ramandeep Saini&rsquo;s episode</a>
+                    </li>
+                    <li>
+                        <blockquote>Nice video and great setup.</blockquote>
+                        <a class="text-link" href="episodes.html#arvind-chauhan-1" data-episode="arvind-chauhan-1">On Arvind Chauhan&rsquo;s episode</a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ===== LAST CALL TO ACTION ===== -->
+        <section class="call">
+            <div class="wrap">
+                <h2>Be a guest on Zetrahedron</h2>
+                <a class="button button-dark" href="contact.html?for=guest">Send an enquiry</a>
+            </div>
+        </section>
+
+        <!-- ===== VIDEO PLAYER: opens when an episode is chosen ===== -->
+        <dialog class="player" aria-labelledby="player-topic">
+            <button class="player-close" type="button">Close</button>
+            <div class="player-screen"></div>
+            <div class="player-text">
+                <h2 id="player-topic">Episode</h2>
+                <p class="player-guest"></p>
+                <p class="player-about"></p>
+                <a class="text-link" href="https://www.youtube.com/@zetrahedron" target="_blank" rel="noopener">Watch on YouTube</a>
+            </div>
+        </dialog>
+    </main>
+
+    <!-- ===== FOOTER: the same on every page ===== -->
+    <footer class="site-footer">
+        <div class="wrap footer-grid">
+            <div class="footer-brand">
+                <img src="images/logo.png" alt="Zetrahedron, podcast with Samarth" width="120" height="120" loading="lazy">
+                <p>Unscripted interviews from Panchkula, Haryana. Speak in Hindi, English or Punjabi, and now also in Spanish or Marathi.</p>
+            </div>
+            <nav aria-label="Footer">
+                <h2>Pages</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="episodes.html">Episodes</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div>
+                <h2>Contact</h2>
+                <ul>
+                    <li><a href="https://wa.me/917901918816">WhatsApp +91 79019 18816</a></li>
+                    <li><a href="mailto:samarthmakol7@gmail.com">samarthmakol7@gmail.com</a></li>
+                    <li><a href="https://www.youtube.com/@zetrahedron">YouTube</a></li>
+                    <li><a href="https://www.instagram.com/samarthmakol">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="wrap copyright">&copy; 2026 Zetrahedron</p>
+    </footer>
+
+    <!-- On phones these two buttons stay at the bottom of the screen -->
+    <div class="phone-bar">
+        <a class="button button-line" href="https://wa.me/917901918816">WhatsApp</a>
+        <a class="button" href="contact.html?for=guest">Be a guest</a>
     </div>
-    <div class="footer-social">
-      <a href="https://youtube.com/@zetrahedron?si=4b9z_PSMyEkA3kjL" target="_blank" class="social-btn">YouTube</a>
-      <a href="https://www.instagram.com/samarthmakol?igsh=MWEwZDZsNXZzcjQwcg==" target="_blank" class="social-btn">Instagram</a>
-    </div>
-    <p class="footer-copy">&copy; 2025 Zetrahedron. All rights reserved.</p>
-  </footer>
-  <script src="main.js"></script>
+
+    <script src="episodes.js"></script>
+    <script src="main.js"></script>
 </body>
 </html>

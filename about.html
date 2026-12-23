@@ -1,140 +1,156 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>About — Zetrahedron</title>
-  <link rel="stylesheet" href="style.css"/>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/png" href="logo.png"/>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Zetrahedron</title>
+    <meta name="description" content="Zetrahedron is an unscripted interview show from Panchkula, Haryana, founded by Samarth Makol. Read about the founder, the guests and the milestones.">
+    <meta name="theme-color" content="#1531b4">
+
+    <!-- The preview people see when this link is shared on WhatsApp or LinkedIn -->
+    <meta property="og:title" content="About Us | Zetrahedron">
+    <meta property="og:description" content="Zetrahedron is an unscripted interview show from Panchkula, Haryana, founded by Samarth Makol. Read about the founder, the guests and the milestones.">
+    <meta property="og:image" content="https://samarthmakol.github.io/zetrahedron-website/images/preview.jpg">
+    <meta property="og:url" content="https://samarthmakol.github.io/zetrahedron-website/about.html">
+
+    <link rel="icon" href="images/logo.png">
+
+    <!-- Google Fonts: Anek, one font family for all five languages of the show -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600..800&amp;family=Anek+Gurmukhi:wght@600..800&amp;family=Anek+Latin:wdth,wght@75..125,400..800&amp;display=swap">
+
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="cursor" id="cursor"></div>
-  <div class="cursor-follower" id="cursorFollower"></div>
 
-  <nav class="navbar" id="navbar">
-    <a href="index.html" class="nav-logo">
-      <img src="logo.png" alt="Zetrahedron" class="nav-logo-img"/>
-    </a>
-    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
-      <span></span><span></span><span></span>
-    </button>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="index.html" class="nav-link">Home</a></li>
-      <li><a href="about.html" class="nav-link active">About</a></li>
-      <li><a href="episodes.html" class="nav-link">Episodes</a></li>
-      <li><a href="collaborate.html" class="nav-link">Collaborate</a></li>
-      <li><a href="contact.html" class="nav-link">Contact</a></li>
-    </ul>
-  </nav>
+    <a class="skip-link" href="#main">Skip to the content</a>
 
-  <section class="page-hero">
-    <div class="hero-bg">
-      <div class="star-field" id="starField"></div>
-      <div class="hero-glow"></div>
-    </div>
-    <div class="page-hero-content reveal">
-      <p class="section-tag">The Story</p>
-      <h1 class="page-title">About <span class="accent-text">Samarth</span></h1>
-    </div>
-  </section>
+    <!-- ===== HEADER: the same on every page ===== -->
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <img src="images/logo.png" alt="" width="56" height="56">
+            Zetrahedron
+        </a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+        <nav id="menu" class="menu" aria-label="Main">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" aria-current="page">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="episodes.html">Episodes</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <a class="button" href="contact.html?for=guest">Be a guest</a>
+        </nav>
+    </header>
 
-  <section class="about-full">
-    <div class="about-full-grid">
-      <div class="about-full-img reveal">
-        <div class="img-frame large">
-          <img src="host.jpg" alt="Samarth Makol" class="host-photo"/>
-          <div class="img-glow-ring"></div>
+    <main id="main">
+        <!-- ===== TOP: the same layout as on the home page, a little lower ===== -->
+        <section class="hero hero-low">
+            <h1>About Zetrahedron</h1>
+            <img class="hero-photo" src="images/samarth-makol.webp" alt="Samarth Makol speaking to the camera in the Zetrahedron studio" width="1400" height="1002" fetchpriority="high">
+            <div class="hero-text">
+                <p class="lead">We publish honest, unscripted interviews, so that the best ideas do not stay locked inside the best minds.</p>
+            </div>
+        </section>
+
+        <!-- ===== THE FOUNDER ===== -->
+        <section class="section">
+            <div class="wrap story">
+                <h2>Samarth Makol, founder and host</h2>
+                <div>
+                    <p>Samarth Makol founded Zetrahedron in Panchkula, Haryana, to bring the knowledge of experienced people to students and young professionals. The first full episode was published on 15 March 2026.</p>
+                    <p>He interviews people who have built a career, a company or a practice of their own, and asks the questions that young people have. He is a student himself, of business at IIM Bangalore and of computer science at UNSW Bengaluru.</p>
+                    <p>Samarth hosts every conversation. A small team of editors completes the episodes and prepares the short clips.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== WHAT THE SHOW STANDS FOR ===== -->
+        <section class="section section-mist">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>What every guest can expect</h2>
+                </div>
+                <ul class="promises">
+                    <li>
+                        <h3>An unscripted conversation</h3>
+                        <p>We agree on the topic in advance. The conversation itself follows no script, so every answer is your own.</p>
+                    </li>
+                    <li>
+                        <h3>A choice of five languages</h3>
+                        <p>Speak in Hindi, English or Punjabi, and now also in Spanish or Marathi. You can explain your work in the language you know best.</p>
+                    </li>
+                    <li>
+                        <h3>Experienced guests</h3>
+                        <p>Our guests speak from their own work. They include founders, teachers, a corporate lawyer, a dermatologist and a former IAS officer.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ===== MILESTONES: a real order of events, so it is an ordered list ===== -->
+        <section class="section">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>Milestones in 2026</h2>
+                </div>
+                <ol class="months">
+                    <li><h3>March 2026</h3><p>The show begins with five episodes in eleven days: a dermatologist on skin treatments, and three teachers on NEET and JEE.</p></li>
+                    <li><h3>April 2026</h3><p>Vivek Atray, a former IAS officer, on life after the civil services exam.</p></li>
+                    <li><h3>May 2026</h3><p>Advocate Ekant on company law, and Hitesh Gulati on starting a company while in college.</p></li>
+                    <li><h3>June 2026</h3><p>Deepali Gulati on hiring the first employees of a young company.</p></li>
+                    <li><h3>July 2026</h3><p>Dr. Ramandeep Saini on the value of a degree, and Dr. Ruchi Singla on funding and patents.</p></li>
+                    <li class="open-place"><h3>Next</h3><p>Interviews in Spanish and Marathi, alongside Hindi, English and Punjabi.</p></li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="call">
+            <div class="wrap">
+                <h2>Share your experience on the show</h2>
+                <a class="button button-dark" href="contact.html?for=guest">Be a guest</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER: the same on every page ===== -->
+    <footer class="site-footer">
+        <div class="wrap footer-grid">
+            <div class="footer-brand">
+                <img src="images/logo.png" alt="Zetrahedron, podcast with Samarth" width="120" height="120" loading="lazy">
+                <p>Unscripted interviews from Panchkula, Haryana. Speak in Hindi, English or Punjabi, and now also in Spanish or Marathi.</p>
+            </div>
+            <nav aria-label="Footer">
+                <h2>Pages</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="episodes.html">Episodes</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div>
+                <h2>Contact</h2>
+                <ul>
+                    <li><a href="https://wa.me/917901918816">WhatsApp +91 79019 18816</a></li>
+                    <li><a href="mailto:samarthmakol7@gmail.com">samarthmakol7@gmail.com</a></li>
+                    <li><a href="https://www.youtube.com/@zetrahedron">YouTube</a></li>
+                    <li><a href="https://www.instagram.com/samarthmakol">Instagram</a></li>
+                </ul>
+            </div>
         </div>
-        <div class="host-name-card">
-          <h3>Samarth Makol</h3>
-          <p>Host &amp; Founder, Zetrahedron</p>
-          <p class="host-loc">&#128205; Panchkula, Haryana</p>
-        </div>
-      </div>
-      <div class="about-full-text reveal">
-        <p class="section-tag">Who Am I?</p>
-        <h2 class="section-title">19. Curious. Unstoppable.</h2>
-        <p class="about-desc">I'm Samarth Makol, a 19-year-old from Panchkula, Haryana, and the mind behind Zetrahedron. I started this podcast because I believed the best conversations don't happen in classrooms or boardrooms — they happen when two people decide to be completely honest with each other.</p>
-        <p class="about-desc">I interview intellectuals, professionals, entrepreneurs, and change-makers — people who have actually walked the path, not just talked about it. My goal is simple: extract real knowledge, real stories, and real perspectives, and bring them to people who are hungry for more than surface-level content.</p>
-        <p class="about-desc">Zetrahedron is multilingual — Hindi, Punjabi, English, and more — because great ideas deserve to be heard in the language you think in.</p>
-        <div class="about-tags">
-          <span class="tag">&#127897;&#65039; Podcast Host</span>
-          <span class="tag">&#128161; Knowledge Seeker</span>
-          <span class="tag">&#127760; Multilingual</span>
-          <span class="tag">&#128293; Gen-Z Creator</span>
-        </div>
-      </div>
-    </div>
-  </section>
+        <p class="wrap copyright">&copy; 2026 Zetrahedron</p>
+    </footer>
 
-  <section class="mid-quote">
-    <div class="mq-inner reveal">
-      <div class="mq-line"></div>
-      <blockquote class="mq-text">"I started Zetrahedron so that <span class="accent-text">the best ideas</span> don't stay locked inside the best minds."</blockquote>
-      <div class="mq-line"></div>
+    <!-- On phones these two buttons stay at the bottom of the screen -->
+    <div class="phone-bar">
+        <a class="button button-line" href="https://wa.me/917901918816">WhatsApp</a>
+        <a class="button" href="contact.html?for=guest">Be a guest</a>
     </div>
-  </section>
 
-  <section class="mission-section">
-    <div class="mission-inner">
-      <p class="section-tag reveal">The Mission</p>
-      <h2 class="section-title reveal">Why Zetrahedron?</h2>
-      <div class="mission-cards">
-        <div class="mission-card reveal">
-          <div class="mc-icon">&#127919;</div>
-          <h3>Real Knowledge</h3>
-          <p>Interview the best — professionals, intellectuals, entrepreneurs — and let their insights reach everyone.</p>
-        </div>
-        <div class="mission-card reveal">
-          <div class="mc-icon">&#127757;</div>
-          <h3>Break Language Barriers</h3>
-          <p>Podcasting in Hindi, Punjabi, English and more so ideas flow freely regardless of language.</p>
-        </div>
-        <div class="mission-card reveal">
-          <div class="mc-icon">&#9889;</div>
-          <h3>Create Impact</h3>
-          <p>Every episode is a chance for someone watching to shift their perspective and level up their thinking.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="platforms">
-    <p class="section-tag reveal">Follow the Journey</p>
-    <h2 class="section-title reveal">Stay Connected</h2>
-    <div class="platform-cards">
-      <a href="https://youtube.com/@zetrahedron?si=4b9z_PSMyEkA3kjL" target="_blank" class="platform-card reveal">
-        <div class="platform-icon yt">&#9654;</div>
-        <span class="platform-name">YouTube</span>
-        <span class="platform-handle">@zetrahedron</span>
-      </a>
-      <a href="https://www.instagram.com/samarthmakol?igsh=MWEwZDZsNXZzcjQwcg==" target="_blank" class="platform-card reveal">
-        <div class="platform-icon ig">&#10792;</div>
-        <span class="platform-name">Instagram</span>
-        <span class="platform-handle">@samarthmakol</span>
-      </a>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <img src="logo.png" alt="Zetrahedron" class="footer-logo-img"/>
-    <p class="footer-tagline">Beyond the Surface — Deep Conversations in Every Language</p>
-    <div class="footer-links">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="episodes.html">Episodes</a>
-      <a href="collaborate.html">Collaborate</a>
-      <a href="contact.html">Contact</a>
-    </div>
-    <div class="footer-social">
-      <a href="https://youtube.com/@zetrahedron?si=4b9z_PSMyEkA3kjL" target="_blank" class="social-btn">YouTube</a>
-      <a href="https://www.instagram.com/samarthmakol?igsh=MWEwZDZsNXZzcjQwcg==" target="_blank" class="social-btn">Instagram</a>
-    </div>
-    <p class="footer-copy">&copy; 2025 Zetrahedron. All rights reserved.</p>
-  </footer>
-  <script src="main.js"></script>
+    <script src="main.js"></script>
 </body>
 </html>

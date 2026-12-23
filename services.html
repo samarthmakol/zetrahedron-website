@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Zetrahedron</title>
+    <meta name="description" content="Be a guest in a full-length Zetrahedron episode, or sponsor one. See what is included, how it works and where your brand would appear.">
+    <meta name="theme-color" content="#1531b4">
+
+    <!-- The preview people see when this link is shared on WhatsApp or LinkedIn -->
+    <meta property="og:title" content="Services | Zetrahedron">
+    <meta property="og:description" content="Be a guest in a full-length Zetrahedron episode, or sponsor one. See what is included, how it works and where your brand would appear.">
+    <meta property="og:image" content="https://samarthmakol.github.io/zetrahedron-website/images/preview.jpg">
+    <meta property="og:url" content="https://samarthmakol.github.io/zetrahedron-website/services.html">
+
+    <link rel="icon" href="images/logo.png">
+
+    <!-- Google Fonts: Anek, one font family for all five languages of the show -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600..800&amp;family=Anek+Gurmukhi:wght@600..800&amp;family=Anek+Latin:wdth,wght@75..125,400..800&amp;display=swap">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a class="skip-link" href="#main">Skip to the content</a>
+
+    <!-- ===== HEADER: the same on every page ===== -->
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <img src="images/logo.png" alt="" width="56" height="56">
+            Zetrahedron
+        </a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+        <nav id="menu" class="menu" aria-label="Main">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html" aria-current="page">Services</a></li>
+                <li><a href="episodes.html">Episodes</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <a class="button" href="contact.html?for=guest">Be a guest</a>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="hero hero-low">
+            <h1>Guest episodes and sponsorships</h1>
+            <img class="hero-photo" src="images/hitesh-studio.webp" alt="Hitesh Gulati smiling during his episode in the Zetrahedron studio" width="1800" height="1013" fetchpriority="high">
+            <div class="hero-text">
+                <p class="lead">Zetrahedron offers two paid services. Tell us which one suits you, and we will share the price before anything is agreed.</p>
+                <p class="actions">
+                    <a class="button" href="#guest">Guest episode</a>
+                    <a class="button button-line" href="#sponsor">Sponsorship</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- ===== SERVICE 1: THE GUEST EPISODE ===== -->
+        <section class="section" id="guest">
+            <div class="wrap">
+                <div class="offer">
+                    <div>
+                        <h2>Be a guest</h2>
+                        <p class="lead">One full episode about you and your work. We take care of the recording, the editing and the publishing.</p>
+                        <a class="button" href="contact.html?for=guest">Send an enquiry</a>
+                    </div>
+                    <dl class="included">
+                        <div><dt>A full-length episode</dt><dd>Published on the Zetrahedron YouTube channel. Past episodes run from 22 to 53 minutes.</dd></div>
+                        <div><dt>Short clips</dt><dd>Selected moments from your episode, edited for Instagram or YouTube.</dd></div>
+                        <div><dt>Your choice of language</dt><dd>Hindi, English or Punjabi, and now also Spanish or Marathi.</dd></div>
+                        <div><dt>No script</dt><dd>We agree on the topic in advance. The conversation itself is unscripted.</dd></div>
+                    </dl>
+                </div>
+
+                <h3 class="steps-title">How it works</h3>
+                <ol class="steps">
+                    <li><h4>Send an enquiry</h4><p>Share your name, your profession and your topic through our form.</p></li>
+                    <li><h4>Agree on the plan</h4><p>We reply within 48 hours and confirm the topic, the date and the fee.</p></li>
+                    <li><h4>Record the episode</h4><p>Join us in the studio, or online if you cannot travel.</p></li>
+                    <li><h4>See it published</h4><p>We edit and publish the episode, and prepare the short clips.</p></li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ===== SERVICE 2: SPONSORSHIP. The picture changes when a box is ticked ===== -->
+        <section class="section section-mist" id="sponsor">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>Sponsor an episode</h2>
+                    <p>Enter the name of your brand and select where it should appear. The timeline shows its place in the episode.</p>
+                </div>
+                <div class="planner">
+                    <div>
+                        <p class="field">
+                            <label for="planner-brand">Your brand</label>
+                            <input id="planner-brand" type="text" maxlength="24" autocomplete="organization">
+                        </p>
+                        <fieldset class="planner-options">
+                            <legend>Where should it appear?</legend>
+                            <label><input type="checkbox" value="mention" checked> <span><b>A mention</b> Samarth mentions your brand during the conversation.</span></label>
+                            <label><input type="checkbox" value="segment"> <span><b>A dedicated segment</b> A part of the episode is reserved for your brand.</span></label>
+                            <label><input type="checkbox" value="shoutouts"> <span><b>Shoutouts</b> Your brand is featured on our YouTube channel and Instagram page.</span></label>
+                        </fieldset>
+                    </div>
+                    <div class="planner-view">
+                        <div aria-hidden="true">
+                            <p>Example: a 40-minute episode</p>
+                            <div class="episode-bar">
+                                <span style="--length: 10"></span>
+                                <span data-place="mention" data-with-brand="{brand}" style="--length: 22">Mention</span>
+                                <span style="--length: 16"></span>
+                                <span data-place="segment" data-with-brand="The {brand} segment" style="--length: 34">Your segment</span>
+                                <span style="--length: 18"></span>
+                            </div>
+                            <p>After publication</p>
+                            <div class="episode-bar">
+                                <span data-place="shoutouts" data-with-brand="{brand} on YouTube" style="--length: 50">YouTube shoutout</span>
+                                <span data-place="shoutouts" data-with-brand="{brand} on Instagram" style="--length: 50">Instagram shoutout</span>
+                            </div>
+                        </div>
+                        <p class="planner-result" role="status">Your brand appears in 1 place.</p>
+                        <a class="button" id="planner-link" href="contact.html?for=sponsor">Request a quote</a>
+                    </div>
+                </div>
+
+                <!-- Real figures, so a real table -->
+                <div class="reach">
+                    <div>
+                        <h3>Most watched episodes</h3>
+                        <p>Our 21 videos had received 13,969 views by 23 December 2026. <a href="https://www.youtube.com/@zetrahedron">See the latest figures on YouTube</a>.</p>
+                    </div>
+                    <section class="table-scroll" tabindex="0" aria-label="Most watched episodes">
+                        <table>
+                            <thead>
+                                <tr><th scope="col">Episode</th><th scope="col">Guest</th><th scope="col" class="number">Minutes</th><th scope="col" class="number">Views</th></tr>
+                            </thead>
+                            <tbody>
+                            <tr><td><a href="episodes.html#ashok-kataria">Preparing for JEE: what it takes</a></td><td>Dr. Ashok Kataria</td><td class="number">32</td><td class="number">1,646</td></tr>
+                            <tr><td><a href="episodes.html#arvind-chauhan-1">Four top-ten JEE ranks from one class</a></td><td>Arvind Chauhan</td><td class="number">53</td><td class="number">1,113</td></tr>
+                            <tr><td><a href="episodes.html#arvind-chauhan-2">The IIT tag: talent or label?</a></td><td>Arvind Chauhan</td><td class="number">49</td><td class="number">795</td></tr>
+                            <tr><td><a href="episodes.html#ramandeep-saini">Is your degree still relevant?</a></td><td>Dr. Ramandeep Saini</td><td class="number">26</td><td class="number">644</td></tr>
+                            </tbody>
+                        </table>
+                    </section>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== QUESTIONS ===== -->
+        <section class="section">
+            <div class="wrap questions">
+                <h2>Frequently asked questions</h2>
+                <div>
+                    <details open>
+                        <summary>What do the services cost?</summary>
+                        <p>Both services are paid. We share the price when you contact us, before anything is agreed.</p>
+                    </details>
+                    <details>
+                        <summary>Do I need to come to the studio?</summary>
+                        <p>Every episode so far was recorded in our studio, and we recommend it. If you cannot travel, we can record online.</p>
+                    </details>
+                    <details>
+                        <summary>What if I have no experience on camera?</summary>
+                        <p>No experience is needed. We agree on the topic in advance, Samarth guides the conversation, and our editors complete the episode.</p>
+                    </details>
+                    <details>
+                        <summary>Who watches Zetrahedron?</summary>
+                        <p>The show is made for young people who are choosing a degree, a career or a first business. Most of our episodes cover these topics.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="call">
+            <div class="wrap">
+                <h2>Plan your episode or sponsorship</h2>
+                <a class="button button-dark" href="contact.html">Contact us</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER: the same on every page ===== -->
+    <footer class="site-footer">
+        <div class="wrap footer-grid">
+            <div class="footer-brand">
+                <img src="images/logo.png" alt="Zetrahedron, podcast with Samarth" width="120" height="120" loading="lazy">
+                <p>Unscripted interviews from Panchkula, Haryana. Speak in Hindi, English or Punjabi, and now also in Spanish or Marathi.</p>
+            </div>
+            <nav aria-label="Footer">
+                <h2>Pages</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="episodes.html">Episodes</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div>
+                <h2>Contact</h2>
+                <ul>
+                    <li><a href="https://wa.me/917901918816">WhatsApp +91 79019 18816</a></li>
+                    <li><a href="mailto:samarthmakol7@gmail.com">samarthmakol7@gmail.com</a></li>
+                    <li><a href="https://www.youtube.com/@zetrahedron">YouTube</a></li>
+                    <li><a href="https://www.instagram.com/samarthmakol">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="wrap copyright">&copy; 2026 Zetrahedron</p>
+    </footer>
+
+    <!-- On phones these two buttons stay at the bottom of the screen -->
+    <div class="phone-bar">
+        <a class="button button-line" href="https://wa.me/917901918816">WhatsApp</a>
+        <a class="button" href="contact.html?for=guest">Be a guest</a>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

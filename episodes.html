@@ -1,138 +1,165 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Episodes — Zetrahedron</title>
-  <link rel="stylesheet" href="style.css"/>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/png" href="logo.png"/>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Episodes | Zetrahedron</title>
+    <meta name="description" content="Watch full-length Zetrahedron interviews on business, exams, careers and health. Search by guest or topic.">
+    <meta name="theme-color" content="#1531b4">
+
+    <!-- The preview people see when this link is shared on WhatsApp or LinkedIn -->
+    <meta property="og:title" content="Episodes | Zetrahedron">
+    <meta property="og:description" content="Watch full-length Zetrahedron interviews on business, exams, careers and health. Search by guest or topic.">
+    <meta property="og:image" content="https://samarthmakol.github.io/zetrahedron-website/images/preview.jpg">
+    <meta property="og:url" content="https://samarthmakol.github.io/zetrahedron-website/episodes.html">
+
+    <link rel="icon" href="images/logo.png">
+
+    <!-- Google Fonts: Anek, one font family for all five languages of the show -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600..800&amp;family=Anek+Gurmukhi:wght@600..800&amp;family=Anek+Latin:wdth,wght@75..125,400..800&amp;display=swap">
+
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="cursor" id="cursor"></div>
-  <div class="cursor-follower" id="cursorFollower"></div>
 
-  <nav class="navbar" id="navbar">
-    <a href="index.html" class="nav-logo">
-      <img src="logo.png" alt="Zetrahedron" class="nav-logo-img"/>
-    </a>
-    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
-      <span></span><span></span><span></span>
-    </button>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="index.html" class="nav-link">Home</a></li>
-      <li><a href="about.html" class="nav-link">About</a></li>
-      <li><a href="episodes.html" class="nav-link active">Episodes</a></li>
-      <li><a href="collaborate.html" class="nav-link">Collaborate</a></li>
-      <li><a href="contact.html" class="nav-link">Contact</a></li>
-    </ul>
-  </nav>
+    <a class="skip-link" href="#main">Skip to the content</a>
 
-  <section class="page-hero">
-    <div class="hero-bg">
-      <div class="star-field" id="starField"></div>
-      <div class="hero-glow"></div>
-    </div>
-    <div class="page-hero-content reveal">
-      <p class="section-tag">All Episodes</p>
-      <h1 class="page-title">The <span class="accent-text">Conversations</span></h1>
-      <p class="page-sub">Every episode is a deep dive. Watch on YouTube or follow clips on Instagram.</p>
-    </div>
-  </section>
+    <!-- ===== HEADER: the same on every page ===== -->
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <img src="images/logo.png" alt="" width="56" height="56">
+            Zetrahedron
+        </a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+        <nav id="menu" class="menu" aria-label="Main">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="episodes.html" aria-current="page">Episodes</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <a class="button" href="contact.html?for=guest">Be a guest</a>
+        </nav>
+    </header>
 
-  <section class="episodes-section">
-    <div class="episodes-cta-grid">
-      <div class="ep-channel-card reveal yt-card">
-        <div class="ep-ch-top">
-          <div class="platform-icon yt big">&#9654;</div>
-          <div>
-            <h3>Full Episodes</h3>
-            <p>Watch complete, uncut conversations on our YouTube channel.</p>
-          </div>
+    <main id="main">
+        <section class="page-top page-top-short">
+            <div class="wrap">
+                <h1>Episodes</h1>
+                <p class="lead">Full conversations on business, careers and health. Select an episode to watch it on this page.</p>
+            </div>
+        </section>
+
+        <section class="section section-tight">
+            <div class="wrap">
+                <!-- ===== SEARCH, FILTER AND SORT ===== -->
+                <form class="finder" role="search">
+                    <p class="field">
+                        <label for="search">Search by guest or topic</label>
+                        <input id="search" name="search" type="search" placeholder="For example: JEE, funding or law">
+                    </p>
+                    <fieldset class="chips">
+                        <legend>Show</legend>
+                        <label><input type="radio" name="group" value="all" checked> <span>All</span></label>
+                        <label><input type="radio" name="group" value="business"> <span>Business</span></label>
+                        <label><input type="radio" name="group" value="careers"> <span>Exams and careers</span></label>
+                        <label><input type="radio" name="group" value="health"> <span>Health</span></label>
+                    </fieldset>
+                    <p class="field">
+                        <label for="sort">Sort by</label>
+                        <select id="sort" name="sort">
+                            <option value="newest">Newest</option>
+                            <option value="watched">Most watched</option>
+                            <option value="longest">Longest</option>
+                        </select>
+                    </p>
+                    <button class="hidden-text" type="submit">Search</button>
+                </form>
+                <p class="finder-count" role="status"></p>
+
+                <!-- main.js fills this list from episodes.js, using the template below as a pattern -->
+                <ul class="episode-list">
+                    <li class="open-place">
+                        <div>
+                            <p class="big">Be our next guest.</p>
+                            <p>Share your knowledge and experience with our viewers.</p>
+                        </div>
+                        <a class="button button-dark" href="contact.html?for=guest">Be a guest</a>
+                    </li>
+                </ul>
+                <template id="episode-pattern">
+                    <li class="episode">
+                        <button type="button">
+                            <span class="picture"><span class="play"></span></span>
+                            <b>Topic</b>
+                        </button>
+                        <p></p>
+                    </li>
+                </template>
+                <noscript><p>Please turn on JavaScript, or <a href="https://www.youtube.com/@zetrahedron">watch the episodes on YouTube</a>.</p></noscript>
+
+                <!-- Shown when a search finds nothing -->
+                <div class="nothing-found" hidden>
+                    <h2>No episode on <span></span> yet</h2>
+                    <p>If this is your field, we would be glad to hear from you.</p>
+                    <a class="button" href="contact.html?for=guest">Be a guest</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== VIDEO PLAYER: opens when an episode is chosen ===== -->
+        <dialog class="player" aria-labelledby="player-topic">
+            <button class="player-close" type="button">Close</button>
+            <div class="player-screen"></div>
+            <div class="player-text">
+                <h2 id="player-topic">Episode</h2>
+                <p class="player-guest"></p>
+                <p class="player-about"></p>
+                <a class="text-link" href="https://www.youtube.com/@zetrahedron" target="_blank" rel="noopener">Watch on YouTube</a>
+            </div>
+        </dialog>
+    </main>
+
+    <!-- ===== FOOTER: the same on every page ===== -->
+    <footer class="site-footer">
+        <div class="wrap footer-grid">
+            <div class="footer-brand">
+                <img src="images/logo.png" alt="Zetrahedron, podcast with Samarth" width="120" height="120" loading="lazy">
+                <p>Unscripted interviews from Panchkula, Haryana. Speak in Hindi, English or Punjabi, and now also in Spanish or Marathi.</p>
+            </div>
+            <nav aria-label="Footer">
+                <h2>Pages</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="episodes.html">Episodes</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div>
+                <h2>Contact</h2>
+                <ul>
+                    <li><a href="https://wa.me/917901918816">WhatsApp +91 79019 18816</a></li>
+                    <li><a href="mailto:samarthmakol7@gmail.com">samarthmakol7@gmail.com</a></li>
+                    <li><a href="https://www.youtube.com/@zetrahedron">YouTube</a></li>
+                    <li><a href="https://www.instagram.com/samarthmakol">Instagram</a></li>
+                </ul>
+            </div>
         </div>
-        <ul class="ep-ch-features">
-          <li>&#10022; Long-form interviews</li>
-          <li>&#10022; Unfiltered conversations</li>
-          <li>&#10022; New episodes regularly</li>
-          <li>&#10022; Subtitles available</li>
-        </ul>
-        <a href="https://youtube.com/@zetrahedron?si=4b9z_PSMyEkA3kjL" target="_blank" class="btn-primary">Watch on YouTube &#8594;</a>
-      </div>
+        <p class="wrap copyright">&copy; 2026 Zetrahedron</p>
+    </footer>
 
-      <div class="ep-channel-card reveal ig-card">
-        <div class="ep-ch-top">
-          <div class="platform-icon ig big">&#10792;</div>
-          <div>
-            <h3>Clips &amp; Reels</h3>
-            <p>Catch the best moments and behind-the-scenes on Instagram.</p>
-          </div>
-        </div>
-        <ul class="ep-ch-features">
-          <li>&#10022; Highlight reels</li>
-          <li>&#10022; Behind the scenes</li>
-          <li>&#10022; Stories &amp; updates</li>
-          <li>&#10022; Interact with Samarth</li>
-        </ul>
-        <a href="https://www.instagram.com/samarthmakol?igsh=MWEwZDZsNXZzcjQwcg==" target="_blank" class="btn-ghost">Follow on Instagram &#8594;</a>
-      </div>
+    <!-- On phones these two buttons stay at the bottom of the screen -->
+    <div class="phone-bar">
+        <a class="button button-line" href="https://wa.me/917901918816">WhatsApp</a>
+        <a class="button" href="contact.html?for=guest">Be a guest</a>
     </div>
 
-    <div class="ep-divider reveal">
-      <div class="ep-divider-line"></div>
-      <span>What to Expect</span>
-      <div class="ep-divider-line"></div>
-    </div>
-
-    <div class="ep-expect-grid">
-      <div class="ep-expect-item reveal">
-        <span class="ee-num">01</span>
-        <h4>Intellectuals &amp; Professionals</h4>
-        <p>Guests who have done the work, built the thing, walked the path.</p>
-      </div>
-      <div class="ep-expect-item reveal">
-        <span class="ee-num">02</span>
-        <h4>No Fluff Conversations</h4>
-        <p>We skip the intros and go straight to the substance that matters.</p>
-      </div>
-      <div class="ep-expect-item reveal">
-        <span class="ee-num">03</span>
-        <h4>Multi-Language</h4>
-        <p>Hindi, Punjabi, English — we speak in the language ideas flow best.</p>
-      </div>
-      <div class="ep-expect-item reveal">
-        <span class="ee-num">04</span>
-        <h4>Real Impact</h4>
-        <p>Every episode is meant to shift your perspective on something real.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="mid-quote">
-    <div class="mq-inner reveal">
-      <div class="mq-line"></div>
-      <blockquote class="mq-text">"Where Brilliant Minds <span class="accent-text">Meet the Mic</span> — Every Episode."</blockquote>
-      <div class="mq-line"></div>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <img src="logo.png" alt="Zetrahedron" class="footer-logo-img"/>
-    <p class="footer-tagline">Beyond the Surface — Deep Conversations in Every Language</p>
-    <div class="footer-links">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="episodes.html">Episodes</a>
-      <a href="collaborate.html">Collaborate</a>
-      <a href="contact.html">Contact</a>
-    </div>
-    <div class="footer-social">
-      <a href="https://youtube.com/@zetrahedron?si=4b9z_PSMyEkA3kjL" target="_blank" class="social-btn">YouTube</a>
-      <a href="https://www.instagram.com/samarthmakol?igsh=MWEwZDZsNXZzcjQwcg==" target="_blank" class="social-btn">Instagram</a>
-    </div>
-    <p class="footer-copy">&copy; 2025 Zetrahedron. All rights reserved.</p>
-  </footer>
-  <script src="main.js"></script>
+    <script src="episodes.js"></script>
+    <script src="main.js"></script>
 </body>
 </html>
