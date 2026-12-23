@@ -35,4 +35,4 @@ Open `episodes.js`, copy one block, paste it at the top and change the details. 
 
 ## Made with
 
-HTML, CSS and JavaScript, without a framework. Font: Anek, from Google Fonts. Hosting: GitHub Pages. Built with Claude (AI), which generated the code and drafted the text from the owner's brief.
+HTML, CSS and JavaScript, without a framework. Font: Anek, from Google Fonts. Hosting: GitHub Pages. Built by Samarth Makol with ai assistance for creationg unique features.
